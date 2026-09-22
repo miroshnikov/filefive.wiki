@@ -1,4 +1,4 @@
-| Unit  | Pattern     | Result examples |
+| Unit  | Pattern     | Result example |
 |-------|-------------|-----------------|
 | Year  | `yyyy` | 2026 |
 |       | `yy`    | 26 |
